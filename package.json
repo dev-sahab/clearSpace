@@ -24,7 +24,7 @@
     "developer-tools"
   ],
   "scripts": {
-    "start": "node init && electron .",
+    "start": "electron .",
     "dist": "electron-builder --mac --dir",
     "test": "bash test/make-fakehome.sh /tmp/clearspace-fakehome && HOME=/tmp/clearspace-fakehome node --test test/engine.test.js && HOME=/tmp/clearspace-fakehome-safety node --test test/safety.test.js && node --test test/memory.test.js"
   },
